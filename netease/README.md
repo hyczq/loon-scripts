@@ -8,7 +8,7 @@ https://raw.githubusercontent.com/hyczq/loon-scripts/main/netease/NeteaseMusicCh
 
 ## 功能
 
-每日签到、云贝、VIP 成长值、听歌、浏览会员中心、红包雨、免费抽奖、预约领云贝。分享歌曲已移除。
+每日签到、云贝、VIP 成长值、听歌、浏览会员中心、红包雨、免费抽奖、预约领云贝。
 
 ## 说明
 
