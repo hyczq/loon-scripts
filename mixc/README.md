@@ -15,8 +15,6 @@ https://raw.githubusercontent.com/hyczq/loon-scripts/main/mixc/MixcCheckin.lpx
 - `newmixc.cookie.js`：Cookie 抓取，来自 [MaYIHEI/paperclip](https://github.com/MaYIHEI/paperclip) 的 `app/newmixc/newmixc.cookie.js`
 - `newmixc.js`：每日签到，来自 [MaYIHEI/paperclip](https://github.com/MaYIHEI/paperclip) 的 `app/newmixc/newmixc.js`
 
-插件已改为引用本仓库内的脚本副本。
-
 ## 执行时间
 
 每天 08:37，备用 20:37。
